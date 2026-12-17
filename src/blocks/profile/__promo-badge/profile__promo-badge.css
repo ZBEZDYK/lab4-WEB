@@ -1,0 +1,12 @@
+.profile__promo-badge {
+  grid-column: 1 / -1;
+  justify-self: start;
+  padding: 3px 9px;
+  border: 1px solid #d5ab53;
+  border-radius: 999px;
+  background-color: #292111;
+  color: #ffe1a0;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+}
